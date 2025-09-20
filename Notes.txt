@@ -1,0 +1,21 @@
+1) Add a column for Full name using the initial and last name.
+2) And replace M, F, and NC with male, female, and not confirmed.
+3) Now make a date table and add a column as month name, year
+4) And connect these two tables using the date as a common column.
+5) Now, go to the visualization page and then go to canvas settings and make it custom and give height and width, and select background color.
+6) Now, calculate KPIs using DAX calculations.
+7) Now create a measure for no of patients and apply it using a card, and insert a slicer for the year and month, and make it a dropdown, and allow single selection.
+8) Now, extract the date and time separately from the patient admission date in the hospital ER table, because in the date table, we have date and time as 0, but here we are having a different time, so it is not showing in the slicers so add new column as patient admin date and make it as date only instead of date and time and also select date in date table instead of date and time.
+9) Now, in the date table, concatenate the month and year and make it a new column,
+10) Now, as we can see in the month and year slicer, months are not according to sequence; they are alphabetically arranged, so get the month number and sort it using the month number
+11) Now make KPIs such as no of patients, the average wait time, and the number of patients referred
+12) Now create charts for creating admitted vs not admitted. For this, we have to create a new column as admission status, using the patient admission flag.
+13) Now, for displaying patients by age, we have to make a new column, and in that we have to make intervals by 10 name of the column will be age group.
+14) Now measure the percentage of patients seen within 30 minutes. For that, create a new column as Wait time status
+15) Now, gender analysis
+16) Now, racial analysis
+17) Now, time analysis
+18) Now, take the number of patients per hour. For that, take a matrix and set the height and width, and then create a new column as admission hour, and also create a new column as wait time interval, and also create a date column in the calendar table, and sort it from Monday to Sunday. For that, we have to create one more column named weekday, and then conditionally format it, and also take a stacked column chart.
+19) Now name it as a monthly view and then duplicate it for a consolidated view, and make some changes
+20) Now create the 3rd dashboard
+21) Now create Insights
